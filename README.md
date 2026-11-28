@@ -1,4 +1,5 @@
 # Finite replay and proof notes for Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency
+Research record: [Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency](https://supermatics.io/research/hubbard-holstein-pair-correlations).
 
 Davis Rens  
 SuperMatics Inc.  

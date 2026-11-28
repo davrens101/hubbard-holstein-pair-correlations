@@ -10,6 +10,7 @@ authors:
     affiliation: SuperMatics Inc.
     orcid: "https://orcid.org/0000-0001-5839-5197"
 doi: "10.5281/zenodo.24382240"
+url: https://supermatics.io/research/hubbard-holstein-pair-correlations
 repository-code: "https://github.com/SuperMatics-Inc/hubbard-holstein-pair-correlations"
 preferred-citation:
   type: article
