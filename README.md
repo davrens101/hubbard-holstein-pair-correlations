@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/hubbard-holstein-pair-correlations; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24382235>
+
 # Finite replay and proof notes for Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency
 ## Summary
 
