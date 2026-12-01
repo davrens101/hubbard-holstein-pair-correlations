@@ -3,6 +3,7 @@
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage[hidelinks,pdfusetitle]{hyperref}
 \usepackage{microtype}
+\usepackage{array}
 \usepackage{graphicx}
 \newcommand{\DOI}[1]{\mbox{\href{https://doi.org/#1}{\nolinkurl{#1}}}}
 \newtheorem{theorem}{Theorem}
@@ -50,15 +51,15 @@ The proof transforms away the local electron--phonon coupling and uses positivit
 \begin{center}
 \small
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{p{.29\linewidth}p{.37\linewidth}p{.09\linewidth}p{.15\linewidth}}
+\begin{tabular}{>{\raggedright\arraybackslash}p{.29\linewidth}>{\raggedright\arraybackslash}p{.37\linewidth}p{.09\linewidth}p{.15\linewidth}}
 \textbf{Result} & \textbf{Conditions} & \textbf{Status} & \textbf{Location} \\
 \hline
-Attractive-regime pair decay & $U_{\rm eff}>0$; stated small-hopping condition & proved & Theorem~\ref{thm:attractive} \\
-Mott-window pair decay & $U_{\rm eff}<0$; positive charge gap & proved & Theorem~\ref{thm:mott} \\
-Dilute-regime pair decay & $U_{\rm eff}\le0$; outside the gap window & proved & Theorem~\ref{thm:dilute} \\
+Attractive-regime pair decay & $U_{\rm eff}>0$; $\beta t^2/U_{\rm eff}\le2^{-27}$ & proved & Theorem~\ref{thm:attractive} \\
+Mott-window pair decay & $U_{\rm eff}<0$; $G=|U_{\rm eff}|/2-|\mu|>0$; $\beta t^2/G\le2^{-26}$ & proved & Theorem~\ref{thm:mott} \\
+Dilute-regime pair decay & $U_{\rm eff}\le0$; $|\mu|>|U_{\rm eff}|/2$; $G=|\mu|-|U_{\rm eff}|/2>0$; $\beta t^2/G\le2^{-26}$ (stronger bound if $\beta t^2/G\le2^{-28}$) & proved & Theorem~\ref{thm:dilute} \\
 High-temperature pair decay & $\beta t\le1/1024$; all $U_c,\mu$ & proved & Theorem~\ref{thm:hightemp} \\
-Half-filling temperature scale & $\mu=0$; $U\ne U_c$ or high temperature & proved & Corollary~\ref{cor:half} \\
-Finite-volume antiadiabatic limit & Fixed volume and fixed parameters & proved & Theorem~\ref{thm:limit} \\
+Half-filling temperature scale & $\mu=0$; $\tau\ge\min\{1024t,2^{27}t^2/|U-U_c|\}$; second term $+\infty$ at $U=U_c$ & proved & Corollary~\ref{cor:half} \\
+Finite-volume antiadiabatic limit & Fixed volume and parameters; $\Omega\to\infty$ & proved & Theorem~\ref{thm:limit} \\
 Low-temperature Mott edges and degenerate point & Not settled by these bounds & open & Appendix~\ref{sec:open} \\
 \end{tabular}
 \end{center}

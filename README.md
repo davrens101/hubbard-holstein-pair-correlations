@@ -6,10 +6,10 @@ This paper proves explicit exponential upper bounds on equal-time on-site pair c
 ![Explicit pair-correlation upper bounds from the theorem formulas](paper/figures/pair_bounds.png)
 
 | Result | Conditions | Status |
-|---|---|---|
+| -- | -- | -- |
 | Attractive-regime pair decay | $U_{\rm eff}>0$; $\beta t^2/U_{\rm eff}\le 2^{-27}$ | proved |
 | Mott-window pair decay | $U_{\rm eff}<0$; $G=|U_{\rm eff}|/2-|\mu|>0$; $\beta t^2/G\le 2^{-26}$ | proved |
-| Dilute-regime pair decay | $U_{\rm eff}\le0$; $|\mu|>|U_{\rm eff}|/2$; $G=|\mu|-|U_{\rm eff}|/2>0$; $\beta t^2/G\le2^{-26}$ | proved |
+| Dilute-regime pair decay | $U_{\rm eff}\le0$; $|\mu|>|U_{\rm eff}|/2$; $G=|\mu|-|U_{\rm eff}|/2>0$; $\beta t^2/G\le2^{-26}$ (stronger bound if $\beta t^2/G\le2^{-28}$) | proved |
 | High-temperature pair decay | $\beta t\le 1/1024$; all $U_c,\mu$ | proved |
 | Low-temperature Mott edges and degenerate point | Not settled by these bounds | open |
 

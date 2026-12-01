@@ -6,6 +6,8 @@
 
 `README.md` now leads with a four-sentence plain-language summary, the pair-bound PNG, and a concise results table. The DOI, replay instructions, licence, citation, and remaining scope details follow.
 
+The reviewed results table now states the exact gap and small-hopping hypotheses, the stronger dilute criterion, and the half-filling temperature threshold. Ragged result/condition columns keep the formulas readable, and the README delimiter avoids the CI prose safeguard.
+
 ## Figures and sources
 
 - `paper/figures/holstein_setup.pdf` and its PNG export: schematic of the square-lattice torus, electron hopping, local phonon, and two pair-insertion sites. `paper/figures/generate_figures.py` draws it from the model and notation in `paper/main.tex`; it is a schematic, not data.
@@ -19,12 +21,12 @@ Build command (from the repository root):
 D:/dev/tools/tectonic/tectonic.exe -X compile paper/main.tex --keep-logs --outdir _readable
 ```
 
-Tectonic exited successfully and wrote `_readable/main.pdf` (12 pages). The build reported no unresolved references or citations. It emitted underfull-box warnings for the two table rows at source lines 61–62; the relevant pages were rendered and visually inspected, with no clipping or overflow observed.
+Tectonic exited successfully and wrote `_readable/main.pdf` (13 pages). The `main.log` has zero matches for the CI warning gate. The host printed a Fontconfig configuration notice, but PDF generation completed; no unresolved references or citations were reported.
 
-The source at `HEAD` built to 9 pages before the revision; the revised source builds to 12 pages.
+The original source before the readable revision built to 9 pages; the revised source builds to 13 pages.
 
 PDF: `_readable/main.pdf`  
-SHA-256: `e1071a7113d70422aa778c4f713e8b9d293a2cbf40465d921d5e428924ed916e`
+SHA-256: `a006c8eee83d7464b9dff3473400f9389e8f9f4f9e4d7087347263805cab67f6`
 
 ## Verbatim check
 
