@@ -1,4 +1,18 @@
 # Finite replay and proof notes for Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency
+## Summary
+
+This paper proves explicit exponential upper bounds on equal-time on-site pair correlations for the spinful Hubbard–Holstein model on square tori, uniformly over positive phonon frequencies. The bounds apply in the stated attractive, Mott-window, dilute, and high-temperature regimes; canonical conclusions concern translation-invariant thermodynamic limits, not uniform finite-volume canonical estimates. At half filling the estimates combine into the stated temperature scale, while at the degenerate interaction point only the high-temperature estimate is established. These are mathematical bounds, not measurements or evidence of superconductivity; failure of the sufficient expansion criterion does not establish failure of correlation decay.
+
+![Explicit pair-correlation upper bounds from the theorem formulas](paper/figures/pair_bounds.png)
+
+| Result | Conditions | Status |
+|---|---|---|
+| Attractive-regime pair decay | $U_{\rm eff}>0$; $\beta t^2/U_{\rm eff}\le 2^{-27}$ | proved |
+| Mott-window pair decay | $U_{\rm eff}<0$; $G=|U_{\rm eff}|/2-|\mu|>0$; $\beta t^2/G\le 2^{-26}$ | proved |
+| Dilute-regime pair decay | $U_{\rm eff}\le0$; $|\mu|>|U_{\rm eff}|/2$; $G=|\mu|-|U_{\rm eff}|/2>0$; $\beta t^2/G\le2^{-26}$ | proved |
+| High-temperature pair decay | $\beta t\le 1/1024$; all $U_c,\mu$ | proved |
+| Low-temperature Mott edges and degenerate point | Not settled by these bounds | open |
+
 Research record: [Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency](https://supermatics.io/research/hubbard-holstein-pair-correlations).
 
 Davis Rens  

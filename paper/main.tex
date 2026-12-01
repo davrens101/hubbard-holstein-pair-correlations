@@ -3,6 +3,7 @@
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage[hidelinks,pdfusetitle]{hyperref}
 \usepackage{microtype}
+\usepackage{graphicx}
 \newcommand{\DOI}[1]{\mbox{\href{https://doi.org/#1}{\nolinkurl{#1}}}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}{Lemma}
@@ -18,7 +19,11 @@
 \newcommand{\Nodd}{N_{\mathrm{odd}}}
 \newcommand{\Neven}{N_{\mathrm{even}}}
 \title{Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency}
-\author{Davis Rens\\SuperMatics Inc.\\\href{https://orcid.org/0000-0001-5839-5197}{ORCID 0000-0001-5839-5197}}
+\author{Davis Rens\\
+\href{mailto:davisrens@gmail.com}{davisrens@gmail.com}\\
+% AFFILIATION: confirm with Davis at submission
+SuperMatics Inc.\\
+\href{https://orcid.org/0000-0001-5839-5197}{ORCID 0000-0001-5839-5197}}
 \date{\smash{\parbox{.98\linewidth}{\centering\scriptsize
 \ifstaged{\HUBHOLDOI}{Article DOI: \expandafter\DOI\expandafter{\HUBHOLDOI}\quad}{}
 \ifstaged{\HUBHOLSUPPDOI}{Supplement DOI: \expandafter\DOI\expandafter{\HUBHOLSUPPDOI}}{}\\
@@ -30,6 +35,33 @@
 \begin{abstract}
 For the spinful Hubbard–Holstein model on square tori, we prove explicit exponential bounds on equal-time on-site pair correlations, uniform in every positive phonon frequency. Write $U=2g_0^2/\Omega$ for the phonon-mediated attraction and $U_{\rm eff}=U-U_c$. When $U_{\rm eff}>0$, the condition $\beta t^2/U_{\rm eff}\le 2^{-27}$ gives the constants $240/59$ and $5/64$, with no restriction on the chemical potential. When $U_c>U$, the same constants hold in the Mott window under the corresponding charge-gap condition, while dilute regimes have separate bounds. A high-temperature estimate applies for every $U_c$. At half filling these results combine into the scale $\tau\ge\min\{1024t,2^{27}t^2/|U-U_c|\}$. At the degenerate point the only half-filling bound established here is the high-temperature one. The antiadiabatic limit is the Hubbard model, and a finite free-electron example shows that two stated constant forms cannot hold there uniformly in frequency at $\tau=t$. The stopping results concern failure of a sufficient polymer criterion only; they do not imply failure of correlation decay.
 \end{abstract}
+
+\section{Overview}
+
+The Hubbard--Holstein model describes electrons that hop between sites while also coupling to local lattice vibrations. The phonons create an effective on-site attraction; a direct electron interaction can strengthen or oppose it. Pair correlations ask whether two electrons on the same site remain correlated with a pair far away. Their spatial decay is a useful test of what a model allows, but a bound on the decay is not a prediction of superconductivity.
+
+This paper asks how quickly equal-time on-site pair correlations must fall with distance at finite temperature when the phonon frequency can be any positive value. The results are explicit upper bounds on square tori. In the attractive regime, a small-hopping condition relative to the effective attraction gives one exponential bound for every chemical potential. When the effective interaction is repulsive, related bounds hold inside a charge-gapped Mott window and in dilute regimes, with their own gap conditions. A separate high-temperature estimate applies for every direct interaction and chemical potential. At half filling, the high-temperature and interaction-gap estimates combine into a single temperature scale.
+
+The statements retain their finite-volume and thermodynamic-limit qualifications: canonical estimates are for translation-invariant thermodynamic limits, not uniform finite-volume canonical systems. The work also proves that, at fixed finite volume, taking the phonon frequency to infinity gives the corresponding Hubbard model. A free-electron example at the degenerate interaction point rules out two displayed constant forms at one stated temperature; it does not show that free-fermion correlations fail to decay. No low-temperature conclusion is obtained at the Mott edges or at the degenerate point below the stated high-temperature regime. The failure of the sufficient cluster-expansion condition in those regimes is not evidence that correlations fail to decay.
+
+The proof transforms away the local electron--phonon coupling and uses positivity of the resulting oscillator trace to control hopping histories. A convergent polymer expansion then bounds the weight of supports that can connect two pair insertions. The finite replay checks arithmetic and finite-dimensional witnesses; it does not formalize the oscillator identity, infinite-volume cluster expansion, or canonical pressure argument. There are no empirical data or simulation results. Detailed derivations are collected in the appendices.
+
+\section{Results at a glance}
+\begin{center}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{.29\linewidth}p{.37\linewidth}p{.09\linewidth}p{.15\linewidth}}
+\textbf{Result} & \textbf{Conditions} & \textbf{Status} & \textbf{Location} \\
+\hline
+Attractive-regime pair decay & $U_{\rm eff}>0$; stated small-hopping condition & proved & Theorem~\ref{thm:attractive} \\
+Mott-window pair decay & $U_{\rm eff}<0$; positive charge gap & proved & Theorem~\ref{thm:mott} \\
+Dilute-regime pair decay & $U_{\rm eff}\le0$; outside the gap window & proved & Theorem~\ref{thm:dilute} \\
+High-temperature pair decay & $\beta t\le1/1024$; all $U_c,\mu$ & proved & Theorem~\ref{thm:hightemp} \\
+Half-filling temperature scale & $\mu=0$; $U\ne U_c$ or high temperature & proved & Corollary~\ref{cor:half} \\
+Finite-volume antiadiabatic limit & Fixed volume and fixed parameters & proved & Theorem~\ref{thm:limit} \\
+Low-temperature Mott edges and degenerate point & Not settled by these bounds & open & Appendix~\ref{sec:open} \\
+\end{tabular}
+\end{center}
 
 \section{Model and main statements}
 
@@ -108,6 +140,39 @@ Miyao establishes ground-state properties for the Holstein–Hubbard model, incl
 Ueltschi proves analyticity and exponential clustering for Hubbard models without phonons, in high-temperature or small-hopping regimes \cite{uelschiHubbard}. % PRIORWORK
 For Hubbard models without phonons, Koma and Tasaki prove finite-temperature decay of superconducting pair correlations, exponential in one dimension and algebraic in two \cite{komaTasaki}, and Kashima proves exponential decay of equal-time four-point correlations, including singlet-pair correlations, for a copper-oxide Hubbard model at weak coupling \cite{kashima2014}. % PRIORWORK
 None of these results contains dynamical phonons together with finite-temperature pair-decay bounds uniform in phonon frequency, which is the setting of the bounds established here. The statements below give explicit pair-correlation bounds with their precise gap conditions and finite-volume limits. No priority claim is made. The Lang–Firsov representation and the limit as $\Omega$ tends to infinity are used as standard tools.
+
+\section{How to read the bounds}
+
+Each correlation estimate has the form $Cq^{d_\Lambda(x,y)}$, where $C$ and $q<1$ are given explicitly in the theorem. The bound limits the correlation magnitude; it is not a measured value. Figure~\ref{fig:setup} shows the square-lattice model and the two pair-insertion sites. Figure~\ref{fig:bounds} compares the four exact exponential forms as a function of graph distance.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.90\linewidth]{figures/holstein_setup.pdf}
+\caption{Schematic of the square-lattice torus. Dark dots mark electron sites, solid links mark nearest-neighbor hopping, and dashed curves show representative periodic identifications. The orange and blue rings mark the pair-insertion sites; the purple symbol denotes a local phonon. Source: generated by \texttt{paper/figures/generate\_figures.py} from the model definition in \texttt{paper/main.tex}, Hamiltonian~\eqref{eq:hamiltonian}. Schematic only, not data.}
+\label{fig:setup}
+\end{figure}
+
+The plotted functions are exactly the explicit upper bounds in the statements:
+\begin{equation}\label{eq:plotted-bounds}
+\begin{aligned}
+B_{\rm att/Mott}(d)&=\frac{240}{59}\left(\frac5{64}\right)^d,&
+B_{\rm dilute}(d)&=\frac{144}{29}\left(\frac3{32}\right)^d,\\
+B_{\rm stronger\ dilute}(d)&=\frac{288}{61}\left(\frac3{64}\right)^d,&
+B_{\rm high\ temp}(d)&=\frac{1533}{463}\left(\frac{48}{511}\right)^d.
+\end{aligned}
+\end{equation}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.86\linewidth]{figures/pair_bounds.pdf}
+\caption{Equation~\eqref{eq:plotted-bounds} evaluated for integer graph distances $1\le d\le12$. The curves use the theorem's exact prefactors and decay ratios: $(240/59,5/64)$ for the attractive regime and Mott window; $(144/29,3/32)$ and $(288/61,3/64)$ for the two dilute bounds; and $(1533/463,48/511)$ for the high-temperature bound. Each applies only under its corresponding hypotheses in Theorems~\ref{thm:attractive}--\ref{thm:hightemp}. This plots bounds, not measurements. Source: \texttt{paper/main.tex}, Theorems~\ref{thm:attractive}--\ref{thm:hightemp} and equation~\eqref{eq:plotted-bounds}; plotted by \texttt{paper/figures/generate\_figures.py}.}
+\label{fig:bounds}
+\end{figure}
+
+\section{Proof roadmap}
+
+After the Lang--Firsov transformation, the normalized oscillator trace contributes a factor no larger than one. In regimes with an atomic gap, an edge estimate controls the effect of each hopping event in terms of that gap. Connected hopping supports that can join two pair insertions must contain at least their graph distance in edges. The convergent expansion then gives an exponential bound. A separate high-temperature argument does not require an atomic gap. Real pair sources and convexity give the stated canonical transfer only in thermodynamic limits. The detailed estimates and proofs are in Appendices~A--D; the finite-volume antiadiabatic limit is in Appendix~E, limitations of the sufficient criterion in Appendix~F, and the open questions in Appendix~G.
+
+\appendix
 
 \section{Lang–Firsov representation}
 
@@ -387,7 +452,7 @@ At $\beta t=3$ this is greater than two, independently of $|U_{\rm eff}|$. The o
 
 At $U_c=U$, $\mu=0$, the uniform finite-frequency lower bound becomes $w_\Omega(\{e\})\ge t^2F_\beta(U)/4$. In the free limit, $w_\infty(\{e\})=\cosh^4(\beta t/2)-1$, which exceeds $e^{-2}$ at $\beta t=0.51$ and one at $\beta t=1.22$. There is no atomic gap parameter at this point, and the same site-sum criterion fails on a temperature scale of order $t$ in the limit.
 
-\section{Questions left open}
+\section{Questions left open}\label{sec:open}
 
 The arguments establish no low-temperature pair-correlation bound inside the Mott window, where the spin background is degenerate and the relevant hopping scale is $t^2/U_c$. The regime near the Mott edges also remains unresolved. At the degenerate point $U_c=U$, $\mu=0$, the finite-frequency behavior below $\tau=1024t$ is not determined here. The failure of a sufficient cluster criterion in these regimes should not be read as evidence that correlations fail to decay.
 
