@@ -1,4 +1,6 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/hubbard-holstein-pair-correlations; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24382235>
 
@@ -17,10 +19,10 @@ This paper proves explicit exponential upper bounds on equal-time on-site pair c
 | High-temperature pair decay | $\beta t\le 1/1024$; all $U_c,\mu$ | proved |
 | Low-temperature Mott edges and degenerate point | Not settled by these bounds | open |
 
-Research record: [Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency](https://supermatics.io/research/hubbard-holstein-pair-correlations).
+Research record: [Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency](https://doi.org/10.5281/zenodo.24382235).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197).
 
 Paper DOI: [10.5281/zenodo.24382235](https://doi.org/10.5281/zenodo.24382235). Supplement DOI: [10.5281/zenodo.24382240](https://doi.org/10.5281/zenodo.24382240).
@@ -49,7 +51,7 @@ The manuscript is in `paper/main.tex` and `paper/refs.bib`. The byte-exact repla
 python -m pip install mpmath==1.4.1 numpy scipy python-flint pymupdf
 python -B replay/replay.py
 python -B replay/replay.py --all-mutants
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 (cd paper && tectonic --keep-logs main.tex)
 ```
 
