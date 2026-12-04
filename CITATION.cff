@@ -7,18 +7,18 @@ license: Apache-2.0
 authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: "https://orcid.org/0000-0001-5839-5197"
 doi: "10.5281/zenodo.24382240"
-url: https://supermatics.io/research/hubbard-holstein-pair-correlations
-repository-code: "https://github.com/SuperMatics-Inc/hubbard-holstein-pair-correlations"
+url: https://doi.org/10.5281/zenodo.24382235
+repository-code: "https://github.com/davrens101/hubbard-holstein-pair-correlations"
 preferred-citation:
   type: article
   title: "Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency"
   authors:
     - family-names: Rens
       given-names: Davis
-      affiliation: SuperMatics Inc.
+      affiliation: SuperMatics (acquired 2026)
       orcid: "https://orcid.org/0000-0001-5839-5197"
   doi: "10.5281/zenodo.24382235"
   year: 2026
