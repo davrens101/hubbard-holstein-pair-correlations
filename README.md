@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md was edited after release and is excluded from this check.
+README.md and CITATION.cff were edited after release and are excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24382235>
 
@@ -51,7 +51,7 @@ The manuscript is in `paper/main.tex` and `paper/refs.bib`. The byte-exact repla
 python -m pip install mpmath==1.4.1 numpy scipy python-flint pymupdf
 python -B replay/replay.py
 python -B replay/replay.py --all-mutants
-grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
 (cd paper && tectonic --keep-logs main.tex)
 ```
 
