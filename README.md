@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24382235>
-
 # Finite replay and proof notes for Pair correlations in the Hubbard-Holstein model at strong coupling, uniform in the phonon frequency
+
+Verify the finite checks supporting a phonon-frequency-uniform pair-correlation bound for the strong-coupling Hubbard–Holstein model.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `python -B replay/replay.py`.
+
 ## Summary
 
 This paper proves explicit exponential upper bounds on equal-time on-site pair correlations for the spinful Hubbard–Holstein model on square tori, uniformly over positive phonon frequencies. The bounds apply in the stated attractive, Mott-window, dilute, and high-temperature regimes; canonical conclusions concern translation-invariant thermodynamic limits, not uniform finite-volume canonical estimates. At half filling the estimates combine into the stated temperature scale, while at the degenerate interaction point only the high-temperature estimate is established. These are mathematical bounds, not measurements or evidence of superconductivity; failure of the sufficient expansion criterion does not establish failure of correlation decay.
@@ -58,3 +59,7 @@ grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MAN
 ## Licenses and provenance
 
 The replay code and documentation use Apache-2.0. The manuscript text in `paper/` is distributed under CC-BY-4.0 through its paper record. AI agents generated the proofs, code, and manuscript drafts under D. Rens' direction. Separate AI agents carried out the independent review.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
